@@ -1,0 +1,37 @@
+{
+  "jacques2010": {
+    "short": "Jacques & Sebire, 2010",
+    "full": "Jacques, T. S., & Sebire, N. J. (2010). The impact of article titles on citation hits: An analysis of general and specialist medical journals. JRSM Short Reports, 1(1), 2.",
+    "url": "https://doi.org/10.1258/shorts.2009.100020"
+  },
+  "vanwesel2014": {
+    "short": "Van Wesel et al., 2014",
+    "full": "van Wesel, M., Wyatt, S., & ten Haaf, J. (2014). What a difference a colon makes: How superficial factors influence subsequent citation. Scientometrics, 98(3), 1601–1615.",
+    "url": "https://doi.org/10.1007/s11192-013-1154-x"
+  },
+  "heard2023": {
+    "short": "Heard et al., 2023",
+    "full": "Heard, S. B., Cull, C. A., & White, E. R. (2023). If this title is funny, will you cite me? Citation impacts of humour and other features of article titles in ecology and evolution. FACETS, 8, 1–15.",
+    "url": "https://doi.org/10.1139/facets-2022-0079"
+  },
+  "pearson2021": {
+    "short": "Pearson, 2021",
+    "full": "Pearson, W. S. (2021). Quoted speech in linguistics research article titles: Patterns of use and effects on citations. Scientometrics, 126, 3421–3442.",
+    "url": "https://doi.org/10.1007/s11192-020-03827-5"
+  },
+  "zhang2025": {
+    "short": "Zhang & Aryadoust, 2025",
+    "full": "Zhang, S., & Aryadoust, V. (2025). Why are some articles highly cited in applied linguistics? A bibliometric study. Studies in Second Language Acquisition, 47(1), 3–25.",
+    "url": "https://doi.org/10.1017/S0272263124000743"
+  },
+  "fiala2021": {
+    "short": "Fiala et al., 2021",
+    "full": "Fiala, D., Král, P., & Dostal, M. (2021). Are papers asking questions cited more frequently in computer science? Computers, 10(8), 96.",
+    "url": "https://doi.org/10.3390/computers10080096"
+  },
+  "donovan2025": {
+    "short": "Donovan, 2025",
+    "full": "Donovan, J. M. (2025). Disciplinary variation in scholarly impact from two article title elements. Journal of Librarianship and Information Science.",
+    "url": "https://doi.org/10.1177/09610006241311576"
+  }
+}

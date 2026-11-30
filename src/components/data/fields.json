@@ -1,0 +1,399 @@
+[
+  {
+    "id": "medicine",
+    "name": "Medicine",
+    "conventions": [
+      {
+        "id": "length",
+        "label": "Longer titles",
+        "finding": "Longer titles are associated with more citations.",
+        "sources": [
+          "jacques2010",
+          "vanwesel2014"
+        ],
+        "examples": [
+          {
+            "title": "Intensive blood-glucose control with sulphonylureas or insulin compared with conventional treatment and risk of complications in patients with type 2 diabetes (UKPDS 33)",
+            "source": "The Lancet, 1998"
+          }
+        ]
+      },
+      {
+        "id": "colon",
+        "label": "Use a colon",
+        "finding": "Titles with a colon are associated with more citations.",
+        "sources": [
+          "jacques2010"
+        ],
+        "examples": [
+          {
+            "title": "Risks and benefits of estrogen plus progestin in healthy postmenopausal women: principal results from the Women's Health Initiative randomized controlled trial",
+            "source": "JAMA, 2002"
+          }
+        ]
+      },
+      {
+        "id": "acronym",
+        "label": "Acronyms are fine",
+        "finding": "Acronyms in titles are associated with more citations.",
+        "sources": [
+          "jacques2010"
+        ],
+        "examples": [
+          {
+            "title": "CONSORT 2010 Statement: updated guidelines for reporting parallel group randomised trials",
+            "source": "BMJ, 2010"
+          }
+        ]
+      }
+    ],
+    "abstract": "Background: Although more than 80% of the global burden of cardiovascular disease occurs in low-income and middle-income countries, knowledge of the importance of risk factors is largely derived from developed countries. Therefore, the effect of such factors on risk of coronary heart disease in most regions of the world is unknown.\n\nMethods: We established a standardised case-control study of acute myocardial infarction in 52 countries, representing every inhabited continent. 15152 cases and 14820 controls were enrolled. The relation of smoking, history of hypertension or diabetes, waist/hip ratio, dietary patterns, physical activity, consumption of alcohol, blood apolipoproteins (Apo), and psychosocial factors to myocardial infarction are reported here. Odds ratios and their 99% CIs for the association of risk factors to myocardial infarction and their population attributable risks (PAR) were calculated.\n\nFindings: Smoking (odds ratio 2.87 for current vs never, PAR 35.7% for current and former vs never), raised ApoB/ApoA1 ratio (3.25 for top vs lowest quintile, PAR 49.2% for top four quintiles vs lowest quintile), history of hypertension (1.91, PAR 17.9%), diabetes (2.37, PAR 9.9%), abdominal obesity (1.12 for top vs lowest tertile and 1.62 for middle vs lowest tertile, PAR 20.1% for top two tertiles vs lowest tertile), psychosocial factors (2.67, PAR 32.5%), daily consumption of fruits and vegetables (0.70, PAR 13.7% for lack of daily consumption), regular alcohol consumption (0.91, PAR 6.7%), and regular physical activity (0.86, PAR 12.2%), were all significantly related to acute myocardial infarction (p<0.0001 for all risk factors and p=0.03 for alcohol). These associations were noted in men and women, old and young, and in all regions of the world. Collectively, these nine risk factors accounted for 90% of the PAR in men and 94% in women.\n\nInterpretation: Abnormal lipids, smoking, hypertension, diabetes, abdominal obesity, psychosocial factors, consumption of fruits, vegetables, and alcohol, and regular physical activity account for most of the risk of myocardial infarction worldwide in both sexes and at all ages in all regions. This finding suggests that approaches to prevention can be based on similar principles worldwide and have the potential to prevent most premature cases of myocardial infarction.",
+    "titleSets": [
+      [
+        {
+          "title": "Effect of potentially modifiable risk factors associated with myocardial infarction in 52 countries (the INTERHEART study): Case-control study",
+          "applies": [
+            "length",
+            "colon",
+            "acronym"
+          ]
+        },
+        {
+          "title": "Nine Modifiable Risk Factors Account for Most Acute Myocardial Infarction (AMI) Risk Worldwide: A Case-Control Study of Men and Women Across 52 Countries",
+          "applies": [
+            "length",
+            "colon",
+            "acronym"
+          ]
+        },
+        {
+          "title": "Smoking, ApoB/ApoA1 Ratio, and Seven Other Modifiable Factors Explain Over 90% of Population Attributable Risk (PAR) for Acute Myocardial Infarction: Global Case-Control Findings",
+          "applies": [
+            "length",
+            "colon",
+            "acronym"
+          ]
+        }
+      ],
+      [
+        {
+          "title": "Abnormal Lipids, Smoking, Hypertension, Diabetes, Abdominal Obesity, and Psychosocial Factors in Acute Myocardial Infarction: Population Attributable Risk (PAR) Estimates From a Standardised Case-Control Study on Every Inhabited Continent",
+          "applies": [
+            "length",
+            "colon",
+            "acronym"
+          ]
+        },
+        {
+          "title": "Raised ApoB/ApoA1 Ratio and Eight Other Risk Factors in Men and Women, Old and Young: Shared Principles for Preventing Premature Myocardial Infarction Worldwide",
+          "applies": [
+            "length",
+            "colon",
+            "acronym"
+          ]
+        },
+        {
+          "title": "Similar Risk Factors for Acute Myocardial Infarction in All Regions of the World: Odds Ratios, 99% CIs, and Population Attributable Risks From 15152 Cases and 14820 Controls",
+          "applies": [
+            "length",
+            "colon",
+            "acronym"
+          ]
+        }
+      ]
+    ]
+  },
+  {
+    "id": "ecology",
+    "name": "Ecology & Evolution",
+    "conventions": [
+      {
+        "id": "humor",
+        "label": "Humor helps",
+        "finding": "Funny titles are associated with more citations after correcting for paper importance.",
+        "sources": [
+          "heard2023"
+        ],
+        "examples": [
+          {
+            "title": "Homage to Santa Rosalia or Why Are There So Many Kinds of Animals?",
+            "source": "The American Naturalist, 1959"
+          }
+        ]
+      },
+      {
+        "id": "no-acronym",
+        "label": "Avoid acronyms",
+        "finding": "Acronyms are associated with 41% fewer citations.",
+        "sources": [
+          "heard2023"
+        ],
+        "examples": [
+          {
+            "title": "The Paradox of the Plankton",
+            "source": "The American Naturalist, 1961"
+          }
+        ]
+      },
+      {
+        "id": "no-taxon",
+        "label": "Avoid species names",
+        "finding": "Taxonomic names are associated with 32% fewer citations.",
+        "sources": [
+          "heard2023"
+        ],
+        "examples": [
+          {
+            "title": "Is It Time to Bury the Ecosystem Concept? (With Full Military Honors, of Course!)",
+            "source": "Ecology, 2001"
+          }
+        ]
+      }
+    ],
+    "abstract": "The ecosystem concept has become a standard paradigm for studying ecological systems. Underlying the ecosystem concept is a “machine analogy” derived from Systems Analysis. This analogy is difficult to reconcile with our current understanding of ecological systems as metastable adaptive systems that may operate far from equilibrium. This paper discusses some logical and scientific problems associated with the ecosystem concept, and suggests a number of modifications in the paradigm to address these problems.",
+    "titleSets": [
+      [
+        {
+          "title": "Is It Time to Bury the Ecosystem Concept? (With Full Military Honors, of Course!)",
+          "applies": [
+            "humor",
+            "no-acronym",
+            "no-taxon"
+          ]
+        },
+        {
+          "title": "Rage Against the Machine Analogy: Rethinking the Ecosystem Concept for Adaptive, Far-From-Equilibrium Systems",
+          "applies": [
+            "humor",
+            "no-acronym",
+            "no-taxon"
+          ]
+        },
+        {
+          "title": "The Ghost in the Ecosystem Machine: Why Ecological Systems Refuse to Run Like Clockwork",
+          "applies": [
+            "humor",
+            "no-acronym",
+            "no-taxon"
+          ]
+        }
+      ],
+      [
+        {
+          "title": "Not a Well-Oiled Machine: Ecological Systems Behaving Badly Far From Equilibrium",
+          "applies": [
+            "humor",
+            "no-acronym",
+            "no-taxon"
+          ]
+        },
+        {
+          "title": "Pull the Plug on the Machine? Logical and Scientific Snags in the Ecosystem Paradigm",
+          "applies": [
+            "humor",
+            "no-acronym",
+            "no-taxon"
+          ]
+        },
+        {
+          "title": "Some Assembly Not Required: Why Adaptive Ecological Systems Defy the Machine Analogy",
+          "applies": [
+            "humor",
+            "no-acronym",
+            "no-taxon"
+          ]
+        }
+      ]
+    ]
+  },
+  {
+    "id": "linguistics",
+    "name": "Linguistics",
+    "conventions": [
+      {
+        "id": "short",
+        "label": "Shorter titles",
+        "finding": "Shorter titles are associated with more citations.",
+        "sources": [
+          "zhang2025"
+        ],
+        "examples": [
+          {
+            "title": "The Social Motivation of a Sound Change",
+            "source": "Word, 1963"
+          }
+        ]
+      },
+      {
+        "id": "no-quote",
+        "label": "Avoid quoted speech",
+        "finding": "Titles with quoted speech are associated with fewer citations.",
+        "sources": [
+          "pearson2021"
+        ],
+        "examples": [
+          {
+            "title": "A Simplest Systematics for the Organization of Turn-Taking for Conversation",
+            "source": "Language, 1974"
+          }
+        ]
+      },
+      {
+        "id": "mark-quote",
+        "label": "If quoting, use quotation marks",
+        "finding": "Unmarked quotes did worse, and quotes phrased as questions hurt less.",
+        "sources": [
+          "pearson2021"
+        ],
+        "examples": [
+          {
+            "title": "How Big Is \"Big\"? Interpreting Effect Sizes in L2 Research",
+            "source": "Language Learning, 2014"
+          }
+        ]
+      }
+    ],
+    "abstract": "This article describes the development and evaluation of a new academic word list (Coxhead, 1998), which was compiled from a corpus of 3.5 million running words of written academic text by examining the range and frequency of words outside the first 2,000 most frequently occurring words of English, as described by West (1953). The AWL contains 570 word families that account for approximately 10.0% of the total words (tokens) in academic texts but only 1.4% of the total words in a fiction collection of the same size. This difference in coverage provides evidence that the list contains predominantly academic words. By highlighting the words that university students meet in a wide range of academic texts, the AWL shows learners with academic goals which words are most worth studying. The list also provides a useful basis for further research into the nature of academic vocabulary.",
+    "titleSets": [
+      [
+        {
+          "title": "A new academic word list",
+          "applies": [
+            "short",
+            "no-quote"
+          ]
+        },
+        {
+          "title": "Core Academic Vocabulary for University Students",
+          "applies": [
+            "short",
+            "no-quote"
+          ]
+        },
+        {
+          "title": "\"Which Words Matter?\": An Academic Word List",
+          "applies": [
+            "short",
+            "mark-quote"
+          ]
+        }
+      ],
+      [
+        {
+          "title": "Words Worth Studying in Academic Texts",
+          "applies": [
+            "short",
+            "no-quote"
+          ]
+        },
+        {
+          "title": "Academic Vocabulary: Building and Testing a Word List",
+          "applies": [
+            "short",
+            "no-quote"
+          ]
+        },
+        {
+          "title": "570 Word Families of Academic English",
+          "applies": [
+            "short",
+            "no-quote"
+          ]
+        }
+      ]
+    ]
+  },
+  {
+    "id": "cs",
+    "name": "Computer Science",
+    "conventions": [
+      {
+        "id": "question",
+        "label": "Question titles",
+        "finding": "Titles ending in a question mark are associated with about 20% more citations in computer science.",
+        "sources": [
+          "fiala2021"
+        ],
+        "examples": [
+          {
+            "title": "\"Why Should I Trust You?\": Explaining the Predictions of Any Classifier",
+            "source": "KDD, 2016"
+          }
+        ]
+      },
+      {
+        "id": "length-neutral",
+        "label": "Length doesn't matter",
+        "finding": "Title length shows no clear link to citations in computer science.",
+        "sources": [
+          "donovan2025"
+        ],
+        "examples": [
+          {
+            "title": "Attention Is All You Need",
+            "source": "NeurIPS, 2017"
+          }
+        ],
+        "neutral": true
+      },
+      {
+        "id": "colon-neutral",
+        "label": "Colons don't matter",
+        "finding": "Colons in titles show no clear link to citations in computer science.",
+        "sources": [
+          "donovan2025"
+        ],
+        "examples": [
+          {
+            "title": "BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding",
+            "source": "NAACL, 2019"
+          }
+        ],
+        "neutral": true
+      }
+    ],
+    "abstract": "Many deep neural networks trained on natural images exhibit a curious phenomenon in common: on the first layer they learn features similar to Gabor filters and color blobs. Such first-layer features appear not to be specific to a particular dataset or task, but general in that they are applicable to many datasets and tasks. Features must eventually transition from general to specific by the last layer of the network, but this transition has not been studied extensively. In this paper we experimentally quantify the generality versus specificity of neurons in each layer of a deep convolutional neural network and report a few surprising results. Transferability is negatively affected by two distinct issues: (1) the specialization of higher layer neurons to their original task at the expense of performance on the target task, which was expected, and (2) optimization difficulties related to splitting networks between co-adapted neurons, which was not expected. In an example network trained on ImageNet, we demonstrate that either of these two issues may dominate, depending on whether features are transferred from the bottom, middle, or top of the network. We also document that the transferability of features decreases as the distance between the base task and target task increases, but that transferring features even from distant tasks can be better than using random features. A final surprising result is that initializing a network with transferred features from almost any number of layers can produce a boost to generalization that lingers even after fine-tuning to the target dataset.",
+    "titleSets": [
+      [
+        {
+          "title": "How transferable are features in deep neural networks?",
+          "applies": [
+            "question"
+          ]
+        },
+        {
+          "title": "General or Specific? How Features Change Across the Layers of Deep Networks",
+          "applies": [
+            "question"
+          ]
+        },
+        {
+          "title": "Which Layers Transfer? Measuring Feature Generality in Deep Neural Networks",
+          "applies": [
+            "question"
+          ]
+        }
+      ],
+      [
+        {
+          "title": "Do Neural Network Features Go From General to Specific, Layer by Layer?",
+          "applies": [
+            "question"
+          ]
+        },
+        {
+          "title": "Specialized Neurons or Broken Co-Adaptation: What Limits Feature Transfer in Deep Networks?",
+          "applies": [
+            "question"
+          ]
+        },
+        {
+          "title": "Can Transferred Features From Distant Tasks Still Beat Random Features?",
+          "applies": [
+            "question"
+          ]
+        }
+      ]
+    ]
+  }
+]

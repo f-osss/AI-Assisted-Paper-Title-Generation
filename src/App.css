@@ -1,0 +1,303 @@
+:root {
+    --bg: #f7f7f8;
+    --surface: #ffffff;
+    --text: #1c1c1e;
+    --muted: #6b6b73;
+    --border: #e2e2e6;
+    --accent: #3b5bdb;
+    --accent-text: #ffffff;
+    --tag-bg: #eef1fb;
+    --tag-text: #2f4ab8;
+    --radius: 10px;
+}
+
+@media (prefers-color-scheme: dark) {
+    :root {
+        --bg: #141416;
+        --surface: #1e1e21;
+        --text: #ececef;
+        --muted: #a0a0a8;
+        --border: #33333a;
+        --accent: #6b8cff;
+        --accent-text: #0e0e10;
+        --tag-bg: #232a45;
+        --tag-text: #b8c6ff;
+    }
+}
+
+body {
+    background: var(--bg);
+    color: var(--text);
+}
+
+.app {
+    max-width: 860px;
+    margin: 0 auto;
+    padding: 24px 20px 48px;
+}
+
+/* Header */
+.app-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    margin-bottom: 24px;
+}
+
+.app-header h1 {
+    margin: 0;
+    font-size: 1.5rem;
+}
+
+.field-selector {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-weight: 600;
+}
+
+/* Cards */
+section {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+/* Form */
+label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 6px;
+}
+
+.field-selector label,
+.field-selector { margin-bottom: 0; }
+
+textarea,
+input[type="text"],
+select {
+    width: 100%;
+    font: inherit;
+    color: var(--text);
+    background: var(--bg);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 10px 12px;
+}
+
+select { width: auto; }
+
+textarea {
+    resize: vertical;
+    margin-bottom: 16px;
+}
+
+input[type="text"] { margin-bottom: 16px; }
+
+textarea:focus,
+input:focus,
+select:focus {
+    outline: 2px solid var(--accent);
+    outline-offset: 1px;
+}
+
+/* Buttons */
+.actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+}
+
+button {
+    font: inherit;
+    font-weight: 600;
+    padding: 9px 16px;
+    border-radius: 8px;
+    border: 1px solid var(--border);
+    background: var(--surface);
+    color: var(--text);
+    cursor: pointer;
+}
+
+button:hover { border-color: var(--accent); }
+
+.actions button:last-child {
+    background: var(--accent);
+    color: var(--accent-text);
+    border-color: var(--accent);
+}
+
+button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+/* Titles */
+.section-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin-bottom: 12px;
+}
+
+.section-header h2 {
+    margin: 0;
+    font-size: 1.15rem;
+}
+
+.keywords-note {
+    color: var(--muted);
+    font-size: 0.9rem;
+    margin: 0 0 12px;
+}
+
+.title-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    gap: 12px;
+}
+
+.title-card {
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 14px 16px;
+    background: var(--bg);
+}
+
+.title-text {
+    margin: 0 0 10px;
+    font-weight: 600;
+}
+
+/* Tags */
+.tags {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+}
+
+.tag {
+    background: var(--tag-bg);
+    color: var(--tag-text);
+    font-size: 0.8rem;
+    font-weight: 600;
+    padding: 3px 10px;
+    border-radius: 999px;
+}
+
+/* Small screens */
+@media (max-width: 600px) {
+    .app-header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    .actions { flex-direction: column; }
+    .actions button { width: 100%; }
+}
+/* Conventions panel */
+.conventions-panel h2 {
+    margin: 0 0 4px;
+    font-size: 1.15rem;
+}
+
+.panel-intro {
+    color: var(--muted);
+    font-size: 0.9rem;
+    margin: 0 0 14px;
+}
+
+.convention-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    gap: 10px;
+}
+
+.convention-row {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.convention-finding {
+    flex: 1;
+    min-width: 200px;
+    color: var(--muted);
+    font-size: 0.9rem;
+}
+
+.info-button {
+    width: 28px;
+    height: 28px;
+    padding: 0;
+    border-radius: 50%;
+    font-style: italic;
+    font-family: Georgia, serif;
+    flex-shrink: 0;
+}
+
+.convention-dialog {
+    max-width: min(520px, calc(100vw - 32px));
+    width: 100%;
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    background: var(--surface);
+    color: var(--text);
+    padding: 0;
+}
+
+.convention-dialog::backdrop { background: rgb(0 0 0 / 0.4); }
+
+.dialog-body { padding: 20px; }
+.dialog-body h3 { margin: 0; }
+.dialog-body h4 {
+    margin: 14px 0 4px;
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: var(--muted);
+}
+.dialog-body p, .dialog-body ul { margin: 0; }
+.dialog-body ul { padding-left: 18px; }
+.muted { color: var(--muted); }
+
+.reference-list li { margin-bottom: 8px; }
+.reference-list a {
+    display: inline-block;
+    margin-left: 6px;
+    color: var(--accent);
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.convention-sources {
+    font-size: 0.8rem;
+    white-space: nowrap;
+}
+
+/* "No clear effect" conventions: muted so they don't read as advice */
+.convention-row.neutral .tag {
+    background: transparent;
+    color: var(--muted);
+    border: 1px dashed var(--border);
+}
+
+.convention-row.neutral .convention-finding { font-style: italic; }
+
+input:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+label:has(+ input:disabled) { color: var(--muted); }
