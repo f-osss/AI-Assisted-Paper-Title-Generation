@@ -33,5 +33,30 @@
     "short": "Donovan, 2025",
     "full": "Donovan, J. M. (2025). Disciplinary variation in scholarly impact from two article title elements. Journal of Librarianship and Information Science.",
     "url": "https://doi.org/10.1177/09610006241311576"
+  },
+  "guo2018": {
+    "short": "Guo et al., 2018",
+    "full": "Guo, F., Ma, C., Shi, Q., & Zong, Q. (2018). Succinct effect or informative effect: The relationship between title length and the number of citations. Scientometrics, 116(3), 1531–1539.",
+    "url": "https://doi.org/10.1007/s11192-018-2805-8"
+  },
+  "gnewuch2017": {
+    "short": "Gnewuch & Wohlrabe, 2017",
+    "full": "Gnewuch, M., & Wohlrabe, K. (2017). Title characteristics and citations in economics. Scientometrics, 110(3), 1573–1578.",
+    "url": "https://doi.org/10.1007/s11192-016-2216-7"
+  },
+  "haslam2008": {
+    "short": "Haslam et al., 2008",
+    "full": "Haslam, N., Ban, L., Kaufmann, L., Loughnan, S., Peters, K., Whelan, J., & Wilson, S. (2008). What makes an article influential? Predicting impact in social and personality psychology. Scientometrics, 76(1), 169–185.",
+    "url": "https://doi.org/10.1007/s11192-007-1892-8"
+  },
+  "sagi2008": {
+    "short": "Sagi & Yechiam, 2008",
+    "full": "Sagi, I., & Yechiam, E. (2008). Amusing titles in scientific journals and article citation. Journal of Information Science, 34(5), 680–687.",
+    "url": "https://doi.org/10.1177/0165551507086261"
+  },
+  "subotic2014": {
+    "short": "Subotić & Mukherjee, 2014",
+    "full": "Subotić, S., & Mukherjee, B. (2014). Short and amusing: The relationship between title characteristics, downloads, and citations in psychology articles. Journal of Information Science, 40(1), 115–124.",
+    "url": "https://doi.org/10.1177/0165551513511393"
   }
 }
